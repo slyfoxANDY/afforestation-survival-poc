@@ -1,0 +1,8 @@
+numpy
+opencv-python
+rasterio
+shapely
+geopandas
+scikit-image
+pandas
+matplotlib
